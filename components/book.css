@@ -1,0 +1,20 @@
+.book {
+  display: flex;
+  /* position: absolute; */
+  /* bottom: 100%; */
+  transform: translateY(-230px);
+
+  width: 180px;
+  height: 220px;
+  background-color: green;
+  margin: 0px 10px 0px 10px;
+  transition: all 0.8s ease;
+  background: radial-gradient(circle at 90% 10%, #8a684a, #272626);
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+
+.book:hover {
+  box-shadow: 0px 0px 20px 0px #161616;
+}
