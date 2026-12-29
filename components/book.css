@@ -18,3 +18,9 @@
 .book:hover {
   box-shadow: 0px 0px 20px 0px #161616;
 }
+
+.book--selected {
+  pointer-events: auto;
+  transform: translate(var(--dx), var(--dy)) scale(1.5) rotateY(180deg);
+  z-index: 2;
+}

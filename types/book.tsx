@@ -1,9 +1,8 @@
 export interface BookType {
-  id: number;
-  title: string;
-  companyName: string;
-  locationName: string;
-  payRange: string;
-  type: string;
-  description: string;
+  bookInfo: {
+    title: string;
+    color: string;
+  };
+  isSelected: boolean;
+  onClick: Function;
 }

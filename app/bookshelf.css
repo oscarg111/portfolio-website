@@ -18,7 +18,6 @@
   background: linear-gradient(rgb(196, 85, 34), brown);
   position: relative;
   padding-left: 10px;
-  z-index: 1;
 }
 
 .shelf::before {
@@ -30,7 +29,6 @@
   height: 16px; /* top-face thickness */
   background: linear-gradient(to bottom, #e8a06a, #c45522);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
-  z-index: 1;
   clip-path: polygon(
     16px 0%,
     /* top-left  — back, inset */ calc(100% - 16px) 0%,
