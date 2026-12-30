@@ -9,14 +9,43 @@
   background-color: green;
   margin: 0px 10px 0px 10px;
   transition: all 0.8s ease;
-  background: radial-gradient(circle at 90% 10%, #8a684a, #272626);
+  background: linear-gradient(
+    to right,
+    rgb(from var(--book-color) calc(r * 0.6) calc(g * 0.6) calc(b * 0.6)) 20%,
+    rgb(from var(--book-color) calc(r * 0.7) calc(g * 0.7) calc(b * 0.7)) 20%,
+    rgb(from var(--book-color) calc(r * 0.7) calc(g * 0.7) calc(b * 0.7)) 40%,
+    rgb(from var(--book-color) calc(r * 0.8) calc(g * 0.8) calc(b * 0.8)) 40%,
+    rgb(from var(--book-color) calc(r * 0.8) calc(g * 0.8) calc(b * 0.8)) 60%,
+    rgb(from var(--book-color) calc(r * 0.9) calc(g * 0.9) calc(b * 0.9)) 60%,
+    rgb(from var(--book-color) calc(r * 0.9) calc(g * 0.9) calc(b * 0.9)) 80%,
+    var(--book-color) 80%
+  );
   align-items: center;
   justify-content: center;
+  clip-path: shape(
+    from 0px 0px,
+    line to 30px 0px,
+    line to 35px 5px,
+    line to 40px 0px,
+    line to top right,
+    line to bottom right,
+    line to 40px 220px,
+    line to 35px 215px,
+    line to 30px 220px,
+    line to bottom left,
+    line to top left
+  );
+  border-radius: 5px;
+  border-width: 5px;
+  border-color: black;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
   z-index: 1;
 }
 
 .book:hover {
-  box-shadow: 0px 0px 20px 0px #161616;
+  box-shadow: 0px 0px 300px 0px #161616;
 }
 
 .book--selected {

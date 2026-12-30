@@ -35,7 +35,13 @@ export default function Book({ bookInfo, isSelected, onClick }: BookType) {
     <div
       ref={bookRef}
       className={isSelected ? "book book--selected" : "book"}
-      style={{ "--dx": dx + "px", "--dy": dy + "px" } as React.CSSProperties}
+      style={
+        {
+          "--dx": dx + "px",
+          "--dy": dy + "px",
+          "--book-color": bookInfo.color,
+        } as React.CSSProperties
+      }
       onClick={() => bookOnClick()}
     >
       <h2>{bookInfo.title}</h2>

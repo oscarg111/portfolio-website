@@ -9,9 +9,9 @@ import { useState } from "react";
 
 export default function Home() {
   let books = [
-    { title: "Test title 1", color: "#FFFFFF" },
-    { title: "Test title 2", color: "#FFFFFF" },
-    { title: "Test title 3", color: "#FFFFFF" },
+    { title: "Test title 1", color: "#b60c0c" },
+    { title: "Test title 2", color: "#29a72f" },
+    { title: "Test title 3", color: "#294cbe" },
   ];
 
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
